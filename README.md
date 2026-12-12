@@ -265,7 +265,8 @@ Capture your **own Postman screenshots** and save them in the `screenshots/` fol
 ### 1. Add Student — POST
 `01-add-student.png`
 
-![Add Student](screenshots/01-add-student.png)
+<img width="560" height="410" alt="image" src="https://github.com/user-attachments/assets/fba3f7de-342b-4a4e-aade-fa01a21efbd9" />
+
 
 ### 2. View All Students — GET
 `02-view-all-students.png`
